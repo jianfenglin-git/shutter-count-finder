@@ -1,4 +1,4 @@
-App Review sample — Shutter Count Checker
+App Review sample — Shutter Count Finder
 
 NikonD70.jpg is an unmodified ExifTool test fixture from ExifTool 13.59, commit 2200871d9cef988051d2a99d67df3bda6cbb30a8, t/images/NikonD70.jpg. ExifTool copyright Phil Harvey; distributed under its Artistic License option (Artistic.txt).
 
